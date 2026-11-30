@@ -187,3 +187,22 @@ if (terminalLive && !reduceMotion) {
   updatePortfolioClock();
   window.setInterval(updatePortfolioClock, 1000);
 })();
+
+// CHRISTMAS 2026 — subtle, lightweight seasonal snowfall.
+(() => {
+  const layer = document.getElementById('christmas-snow');
+  if (!layer || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const count = window.matchMedia('(max-width: 600px)').matches ? 12 : 22;
+  const fragment = document.createDocumentFragment();
+  for (let i = 0; i < count; i += 1) {
+    const flake = document.createElement('span');
+    flake.className = 'snowflake';
+    flake.style.left = (Math.random() * 100).toFixed(2) + '%';
+    flake.style.setProperty('--snow-duration', (12 + Math.random() * 13).toFixed(2) + 's');
+    flake.style.setProperty('--snow-delay', (-Math.random() * 24).toFixed(2) + 's');
+    flake.style.setProperty('--snow-size', (2 + Math.random() * 3).toFixed(2) + 'px');
+    flake.style.setProperty('--snow-drift', (Math.random() * 70 - 35).toFixed(1) + 'px');
+    fragment.appendChild(flake);
+  }
+  layer.appendChild(fragment);
+})();
