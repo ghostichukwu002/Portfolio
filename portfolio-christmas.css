@@ -1,0 +1,103 @@
+/* X-DEVS — Sandstorm Christmas Edition 2026
+   Seasonal layer only: preserves the existing sandstorm system and all page structure. */
+:root {
+  --xmas-pine: #29483b;
+  --xmas-pine-deep: #1f392f;
+  --xmas-burgundy: #783e43;
+  --xmas-champagne: #b8955e;
+  --xmas-frost: #fffdf8;
+  --xmas-mist: #e9e3d8;
+  --xmas-glow: rgba(184,149,94,.18);
+}
+html { scrollbar-color: var(--xmas-pine) var(--paper); }
+::selection { background: rgba(41,72,59,.18); color: var(--ink); }
+.site-header { border-bottom-color: rgba(41,72,59,.13); }
+.site-header .wordmark { text-decoration-color: var(--xmas-champagne); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.header-clock__meta { color: var(--xmas-pine)!important; }
+.header-clock__meta i { background: var(--xmas-champagne)!important; box-shadow: 0 0 0 3px rgba(184,149,94,.13)!important; }
+.progress { background: linear-gradient(90deg,var(--xmas-pine),var(--xmas-champagne))!important; }
+.holiday-strip {
+  position: relative; z-index: 5; min-height: 34px; padding: 7px 5vw;
+  display: flex; align-items: center; justify-content: center; gap: 13px;
+  background: rgba(41,72,59,.055); border-bottom: 1px solid rgba(41,72,59,.10);
+  color: var(--xmas-pine); font: 600 9px/1.4 "IBM Plex Mono",monospace;
+  letter-spacing: .16em;
+}
+.holiday-strip__star { color: var(--xmas-champagne); font-size: 13px; }
+.holiday-strip i { width: 3px; height: 3px; border-radius: 50%; background: var(--xmas-burgundy); }
+.holiday-strip__year { color: var(--xmas-burgundy); }
+.hero { position: relative; }
+.hero:before {
+  content:""; position:absolute; z-index:-1; width:min(56vw,680px); aspect-ratio:1;
+  right:-13%; top:-25%; border-radius:50%; pointer-events:none;
+  background:radial-gradient(circle,rgba(41,72,59,.075),rgba(184,149,94,.035) 42%,transparent 70%);
+}
+.identity { color:var(--xmas-pine)!important; }
+.status { color:var(--xmas-burgundy)!important; }
+.status .pulse { background:var(--xmas-champagne)!important; box-shadow:0 0 0 4px rgba(184,149,94,.15)!important; }
+.seasonal-greeting {
+  display:flex; align-items:center; gap:9px; margin:15px 0 4px;
+  color:var(--xmas-burgundy); font:500 10px/1.5 "IBM Plex Mono",monospace;
+  letter-spacing:.08em; text-transform:uppercase;
+}
+.seasonal-greeting span { color:var(--xmas-champagne); font-size:12px; }
+.hero h1 .line:last-child { color:var(--xmas-pine)!important; }
+.hero .btn.primary,.contact-form .btn.primary {
+  background:var(--xmas-pine)!important; border-color:var(--xmas-pine)!important;
+  color:var(--xmas-frost)!important; box-shadow:0 7px 18px rgba(31,57,47,.13);
+}
+.hero .btn.primary:hover,.contact-form .btn.primary:hover { background:var(--xmas-pine-deep)!important; transform:translateY(-2px); }
+.hero .btn.ghost { border-color:rgba(120,62,67,.38)!important; color:var(--xmas-burgundy)!important; }
+.hero .btn.ghost:hover { background:rgba(120,62,67,.06)!important; border-color:var(--xmas-burgundy)!important; }
+.hero-workspace { border-color:rgba(41,72,59,.19)!important; box-shadow:12px 16px 0 rgba(184,149,94,.13),0 26px 64px rgba(55,43,29,.11)!important; }
+.workspace-top { background:var(--xmas-pine)!important; color:#f8f4eb!important; }
+.workspace-live i,.terminal-state i,.terminal-bottom span i { background:var(--xmas-champagne)!important; }
+.workspace-project--main { background:rgba(41,72,59,.055)!important; }
+.workspace-index { color:var(--xmas-champagne)!important; }
+.workspace-arrow,.workspace-state { color:var(--xmas-burgundy)!important; }
+.active-terminal { border-color:rgba(41,72,59,.22)!important; box-shadow:7px 8px 0 rgba(184,149,94,.12); }
+.terminal-topbar { background:var(--xmas-pine-deep)!important; }
+.terminal-output em { color:#cbb68f!important; }
+.marquee { border-block-color:rgba(41,72,59,.13)!important; }
+.marquee-track span:after { background:var(--xmas-champagne)!important; }
+.section-eyebrow,.eyebrow,.kicker { color:var(--xmas-pine)!important; }
+.section-title { text-decoration-color:rgba(184,149,94,.3); }
+.stat-card:hover,.project-card:hover { border-color:rgba(41,72,59,.28)!important; }
+.tab.is-active { background:var(--xmas-pine)!important; color:var(--xmas-frost)!important; }
+.tab:focus-visible,.btn:focus-visible,.site-header nav a:focus-visible { outline-color:var(--xmas-champagne)!important; }
+.project-card .kicker .live { background:var(--xmas-champagne)!important; }
+.card-link,.text-link { color:var(--xmas-pine)!important; }
+.vis-mailora { background:linear-gradient(135deg,#e7e0d4,#f8f6f1)!important; }
+.vis-nex { background:linear-gradient(135deg,#29483b,#1f392f)!important; }
+.contact-card { border-color:rgba(41,72,59,.18)!important; box-shadow:0 18px 45px rgba(55,43,29,.07),7px 8px 0 rgba(184,149,94,.10); }
+.contact-intro h2 { color:var(--xmas-pine)!important; }
+.contact-links a { text-decoration-color:var(--xmas-champagne)!important; }
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus { border-color:var(--xmas-pine)!important; box-shadow:0 0 0 3px rgba(41,72,59,.09)!important; }
+.site-footer { border-top-color:rgba(41,72,59,.18)!important; }
+.site-footer .wordmark { color:var(--xmas-pine)!important; }
+.site-footer .wordmark-dot { color:var(--xmas-champagne)!important; }
+.christmas-snow { position:fixed; inset:0; z-index:40; overflow:hidden; pointer-events:none; contain:strict; }
+.snowflake {
+  position:absolute; top:-12px; width:var(--snow-size); height:var(--snow-size);
+  border-radius:50%; background:rgba(255,255,255,.82);
+  box-shadow:0 0 5px rgba(184,149,94,.22);
+  animation:snow-fall var(--snow-duration) linear var(--snow-delay) infinite;
+  will-change:transform;
+}
+@keyframes snow-fall {
+  0% { transform:translate3d(0,-2vh,0); opacity:0; }
+  8% { opacity:.7; }
+  90% { opacity:.55; }
+  100% { transform:translate3d(var(--snow-drift),105vh,0); opacity:0; }
+}
+@media(max-width:600px) {
+  .holiday-strip { gap:8px; padding-inline:12px; font-size:8px; letter-spacing:.09em; }
+  .holiday-strip__year { display:none; }
+  .seasonal-greeting { font-size:9px; }
+  .hero:before { width:90vw; right:-40%; top:-8%; }
+  .christmas-snow { opacity:.65; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .christmas-snow { display:none!important; }
+  .hero .btn.primary:hover { transform:none; }
+}
